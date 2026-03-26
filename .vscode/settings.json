@@ -1,0 +1,26 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.format.settings.url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml",
+    "java.format.settings.profile": "GoogleStyle",
+    "java.project.sourcePaths": [
+        "src/main/java",
+        "src/test/java"
+    ],
+    "java.jdt.ls.java.home": null,
+    "maven.terminal.customEnv": [
+        {
+            "environmentVariable": "JAVA_HOME",
+            "value": null
+        }
+    ],
+    "testing.automaticallyOpenTestRetries": true,
+    "java.test.config": {
+        "unit": {
+            "workingDirectory": "${workspaceFolder}",
+            "args": [
+                "-ea"
+            ]
+        }
+    }
+}
